@@ -59,7 +59,7 @@ void drawDuck(const Duck &duck)
 bool hitDuck(Duck &duck, int mouseX, int mouseY)
 {
     if (duck.falling) return false;
-    if (std::abs(mouseX - (int)duck.x) > 2 || std::abs(mouseY - (int)duck.y) > 2)
+    if (std::abs(mouseX - (int)duck.x) > 3 || std::abs(mouseY - (int)duck.y) > 3)
         return false;
 
     duck.falling = true;
