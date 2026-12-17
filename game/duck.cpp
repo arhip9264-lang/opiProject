@@ -41,7 +41,7 @@ void drawDuck(const Duck &duck)
 
     if (!duck.falling)
     {
-        int wing = ((duck.flapTimer / 2) % 2 == 0) ? -1 : 1;
+        int wing = ((duck.flapTimer / 3) % 2 == 0) ? -1 : 1;
         setPixel(dx, dy, DUCK_BODY);
         setPixel(dx - dir, dy, DUCK_BODY);
         setPixel(dx, dy + wing, DUCK_BODY);
