@@ -24,7 +24,7 @@ void updateDuck(Duck &duck, int &misses)
         return;
     }
 
-    if (duck.x <= 2 || duck.x >= W - 2) duck.vx = -duck.vx;
+    if (duck.x <= 2 || duck.x >= W - 3) duck.vx = -duck.vx;
     if (std::rand() % 25 == 0) duck.vy = -0.2f - (std::rand() % 4) * 0.08f;
     if (duck.y < 0)
     {
