@@ -4,7 +4,7 @@
 
 void spawnDuck(Duck &duck)
 {
-    duck.x = 4 + std::rand() % (W - 9);
+    duck.x = 4 + std::rand() % (W - 8);
     duck.y = H - 5;
     duck.vx = 0.5f + (std::rand() % 4) * 0.1f;
     if (std::rand() % 2 == 0) duck.vx = -duck.vx;
